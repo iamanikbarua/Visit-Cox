@@ -1213,12 +1213,12 @@ const PlannerApp = (function () {
     const timelineEl = document.getElementById("pass-condensed-timeline");
     if (timelineEl) {
       timelineEl.innerHTML = schedule.map(day => `
-        <div class="bg-stone-900/90 rounded-2xl p-3 border border-stone-800 flex items-center justify-between text-xs">
-          <div class="flex items-center gap-3">
-            <span class="font-mono text-terracotta-400 font-bold">${plannerEsc(pt("day_tag", { d: dayLabel(day.dayNum) }))}</span>
-            <span class="text-stone-200 font-medium">${plannerEsc(pl(day, "title"))}</span>
+        <div class="bg-[#1e293b]/95 rounded-2xl p-3.5 border border-slate-700/80 flex items-center justify-between text-xs shadow-xs">
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="font-mono text-amber-400 font-bold bg-amber-400/10 px-2.5 py-1 rounded-lg border border-amber-400/20 text-xs shrink-0">${plannerEsc(pt("day_tag", { d: dayLabel(day.dayNum) }))}</span>
+            <span class="text-white font-semibold text-xs sm:text-sm truncate">${plannerEsc(pl(day, "title"))}</span>
           </div>
-          <span class="text-[10px] font-mono text-stone-400 hidden sm:inline-block">${plannerEsc(pl(day, "theme"))}</span>
+          <span class="text-xs font-mono text-stone-300 font-medium hidden sm:inline-block ml-4 text-right shrink-0">${plannerEsc(pl(day, "theme"))}</span>
         </div>
       `).join('');
     }
@@ -1268,12 +1268,12 @@ const PlannerApp = (function () {
     const pTimeline = document.getElementById("phone-pass-timeline");
     if (pTimeline) {
       pTimeline.innerHTML = schedule.slice(0, 3).map(day => `
-        <div class="bg-stone-800/80 rounded-xl p-2.5 border border-stone-700/60 text-left">
+        <div class="bg-slate-800/90 rounded-xl p-3 border border-slate-700/80 text-left">
           <div class="flex items-center justify-between">
-            <span class="text-[10px] font-mono font-bold text-terracotta-400 uppercase">${plannerEsc(pt("day_tag", { d: dayLabel(day.dayNum) }))}</span>
-            <span class="text-[9px] font-mono text-stone-400">${plannerEsc(pl(day, "theme").slice(0, 26))}...</span>
+            <span class="text-[11px] font-mono font-bold text-amber-400 uppercase">${plannerEsc(pt("day_tag", { d: dayLabel(day.dayNum) }))}</span>
+            <span class="text-[10px] font-mono text-stone-300 font-medium">${plannerEsc(pl(day, "theme").slice(0, 26))}...</span>
           </div>
-          <p class="text-xs font-semibold text-white mt-0.5 truncate">${plannerEsc(pl(day, "title"))}</p>
+          <p class="text-xs font-bold text-white mt-1 leading-snug">${plannerEsc(pl(day, "title"))}</p>
         </div>
       `).join('');
     }
@@ -1394,9 +1394,13 @@ const PlannerApp = (function () {
         if (holder) { holder.style.position = "static"; holder.style.left = "auto"; holder.style.top = "auto"; }
         const style = doc.createElement("style");
         // It also cannot blur, so the glow blobs would print as solid circles.
-        style.textContent = `#${cardId} h2, #${cardId} h3, #${cardId} p, #${cardId} span { line-height: 1.45 !important; padding-bottom: 2px; }
-          #${cardId} .truncate { padding-bottom: 0.35em !important; line-height: 1.5 !important; }
-          #${cardId} .blur-3xl { display: none !important; }`;
+        // html2canvas cuts descenders on tight line-heights and overflow:hidden; loosen them in clone.
+        style.textContent = `
+          #${cardId} { overflow: visible !important; }
+          #${cardId} * { overflow: visible !important; }
+          #${cardId} h2, #${cardId} h3, #${cardId} p, #${cardId} span, #${cardId} div { line-height: 1.4 !important; }
+          #${cardId} .blur-3xl { display: none !important; }
+        `;
         doc.head.appendChild(style);
       }
     }).then(canvas => {
@@ -1420,7 +1424,7 @@ const PlannerApp = (function () {
   }
 
   function downloadVisualPass() {
-    exportCard("visual-pass-export-card", "btn-download-pass", pt("busy_pass"), "#111827",
+    exportCard("visual-pass-export-card", "btn-download-pass", pt("busy_pass"), "#0f172a",
       `${safeName("Visit-Cox-Itinerary")}-${state.days}-Days-Pass.png`, 1200);
   }
 
