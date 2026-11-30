@@ -28,6 +28,7 @@ Read before any change: this file, `CODING_STANDARDS.md`, the last section of `j
 - **Ship in place.** Edit the real root files. Never build a "staging" copy in a role folder; copies drift and nothing loads them.
 - **Prove it.** A change is done when `scripts/check.sh` passes and you have exercised the changed path (a test that loads the real file, or a browser check at 375x812 and 1280x800 viewport tiles). Paste the evidence in your report. "Verified" without evidence is a false claim.
 - **No invented facts.** Every price, fare, phone number, distance, rating or legal statement shown to users needs a source and an as-of date in `js/data.js` (`source`, `asOf`) or is marked approximate in the UI. No "100%", "guaranteed", "official" or "verified" unless that is literally true and cited.
+- **Keep `llms.txt` in step.** It is the hand-written page index for AI agents. When you add, rename or remove a page, or change its meta description, update its line in `llms.txt` in the same change.
 - **Stay in your lane.** Edit only the paths your role owns (table above). If you need a change elsewhere, write it in your report for the owner role.
 - **Small diffs.** Fix the root cause once in the shared code; no new frameworks, bundlers or dependencies without the owner's approval.
 - **Secrets.** Nothing secret goes in this repo: it is public and every `js/` file is downloaded by every visitor.

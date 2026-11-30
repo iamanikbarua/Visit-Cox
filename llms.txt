@@ -1,0 +1,28 @@
+# Visit Cox
+
+> An independent, non-commercial travel guide to Cox's Bazar, Bangladesh, in English and Bangla: hotels, food, activities, sights, local transport fares, culture and a trip budget planner.
+
+Visit Cox is written for first-time visitors who want an honest trip budget and fair local fares. It is not a government or tourism-board site. Prices are estimates, shown in BDT or USD: check them before you pay. Most listings, prices and FAQs are filled in by JavaScript from `js/data.js` (linked under Optional), so a reader that does not run JavaScript sees only the page outlines.
+
+## Pages
+
+- [Home](https://iamanikbarua.github.io/Visit-Cox/): overview, quick trip estimate, seasons (Nov to Feb is the calm-sea season), beach flag safety, emergency numbers (999 and Tourist Police helplines, with sources) and FAQ.
+- [Hotels & Resorts](https://iamanikbarua.github.io/Visit-Cox/hotels.html): hotels and beach resorts by star class, price range and zone (Kolatoli, Sugandha, Marine Drive, Inani), with estimated rates; confirm with the hotel.
+- [Food & Dining](https://iamanikbarua.github.io/Visit-Cox/food.html): where to eat: local seafood, bhorta meals, beach fish fry stalls and cafes, ten signature dishes, what to order, rough prices and food-safety tips.
+- [Activities](https://iamanikbarua.github.io/Visit-Cox/activities.html): surfing lessons, parasailing, beach bikes, Chander Gari jeep trips and camping, with rough prices and safety guidelines.
+- [Sightseeing Spots](https://iamanikbarua.github.io/Visit-Cox/spots.html): Himchari, Inani Beach, Moheshkhali and Sonadia islands, Ramu's Buddhist temples and lesser-known places, with how to get there.
+- [Transport & Fares](https://iamanikbarua.github.io/Visit-Cox/transport.html): typical fares for tomtom, CNG, Chander Gari, speedboats and rental cars, plus a fare estimator to agree a price before the ride.
+- [Culture & Heritage](https://iamanikbarua.github.io/Visit-Cox/culture.html): the Rakhine community and Aggameda Khyang monastery, the Ramu 100-foot reclining Buddha, handloom weaving, sampan boats and visitor etiquette.
+- [Trip Planner](https://iamanikbarua.github.io/Visit-Cox/itinerary.html): a day-by-day itinerary for 2, 3 or 5 days by travel style, with a rough budget; save it as a PNG image or print it.
+- [Travel Blog](https://iamanikbarua.github.io/Visit-Cox/blog.html): traveler stories and local guides on Marine Drive routes, seafood and shutki, budgets and island trips.
+
+## Contact
+
+- [Privacy](https://iamanikbarua.github.io/Visit-Cox/privacy.html): who runs the site; Google Analytics only with consent, settings kept in the browser, no accounts, no payments.
+- [Questions and price reports](https://github.com/iamanikbarua/Visit-Cox/issues): the contact route the site names. Issues are public, so post no personal details.
+
+## Optional
+
+- [Site data](https://iamanikbarua.github.io/Visit-Cox/js/data.js): the JavaScript file every page reads: hotels, spots, hidden gems, activities, transport fares, FAQs and UI text in English and Bangla, with sources and as-of dates where cited.
+- [Blog posts](https://iamanikbarua.github.io/Visit-Cox/js/blog.js): the text of the blog posts in English and Bangla (JavaScript).
+- [Sitemap](https://iamanikbarua.github.io/Visit-Cox/sitemap.xml): every page URL.
